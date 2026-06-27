@@ -1,0 +1,3 @@
+fastmcp==3.4.2
+uvicorn
+httpx==0.28.1
